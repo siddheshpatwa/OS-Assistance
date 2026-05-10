@@ -1,0 +1,6 @@
+venv/
+backend/venv/
+assistant-os/backend/venv/
+
+node_modules/
+.env

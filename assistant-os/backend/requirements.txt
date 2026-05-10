@@ -1,0 +1,125 @@
+# ============================================================
+# Assistant OS — Python Dependencies
+# ============================================================
+# Install with: pip install -r requirements.txt
+#
+# PHASE 1 (current) — Local LLM Chat
+# PHASE 2+ — Additional deps listed but commented out
+# Uncomment as you reach each phase.
+# ============================================================
+
+
+# ────────────────────────────────────────────────────────────
+# PHASE 1: Core server + LLM
+# ────────────────────────────────────────────────────────────
+
+# FastAPI — web framework
+# Provides: routing, request validation, auto docs, async support
+fastapi==0.115.5
+
+# Uvicorn — ASGI server that runs FastAPI
+# standard extras include: websockets, httptools (faster HTTP parsing)
+uvicorn[standard]==0.32.1
+
+# Pydantic — data validation (used by FastAPI for request/response models)
+# v2 is significantly faster than v1
+pydantic==2.10.3
+
+# Python-multipart — needed for file upload support (Phase 2)
+# FastAPI requires this for Form and File parameters
+python-multipart==0.0.19
+
+# HuggingFace Transformers — loads and runs LLM models
+# Supports: TinyLlama, Qwen, Mistral, Phi-3, DeepSeek, and thousands more
+transformers==4.47.1
+
+# PyTorch — deep learning framework, required by transformers
+# CPU-only version (smaller download, works everywhere)
+# For GPU support, install from: https://pytorch.org/get-started/locally/
+torch==2.5.1
+
+# Accelerate — HuggingFace library for efficient model loading
+# Enables device_map="auto" and low_cpu_mem_usage=True
+accelerate==1.2.1
+
+# SentencePiece — tokenizer library used by many models (LLaMA, T5, etc.)
+sentencepiece==0.2.0
+
+# Protobuf — required by some tokenizers
+protobuf==5.29.2
+
+
+# ────────────────────────────────────────────────────────────
+# PHASE 2: RAG (Retrieval-Augmented Generation)
+# ────────────────────────────────────────────────────────────
+
+# Sentence Transformers — generates text embeddings
+# Model: all-MiniLM-L6-v2 (fast, small, good quality)
+sentence-transformers==3.3.1
+
+# FAISS — Facebook AI Similarity Search
+# Fast nearest-neighbor search for vector embeddings
+# CPU version (no GPU required)
+faiss-cpu==1.9.0.post1
+
+# PyMuPDF — PDF text extraction (fast, accurate)
+# Imported as: import fitz
+PyMuPDF==1.25.1
+
+# Pandas — CSV reading and data manipulation
+pandas==2.2.3
+
+# NumPy — numerical arrays (used by FAISS and embeddings)
+numpy==2.2.0
+
+
+# ────────────────────────────────────────────────────────────
+# PHASE 3: Memory (SQLite)
+# ────────────────────────────────────────────────────────────
+
+# SQLite is built into Python — no extra package needed!
+# We'll use the standard library: import sqlite3
+# aiosqlite for async SQLite access with FastAPI
+aiosqlite==0.20.0
+
+
+# ────────────────────────────────────────────────────────────
+# PHASE 4: Tools & Automation
+# ────────────────────────────────────────────────────────────
+
+# PSUtil — system and process information
+# Used for: list running processes, CPU/RAM usage, kill processes
+psutil==6.1.1
+
+# PyAutoGUI — GUI automation (mouse, keyboard, screenshots)
+# Used for: clicking, typing, taking screenshots
+# pyautogui==0.9.54
+
+# Keyboard — global keyboard hooks and hotkeys
+# Used for: wake word detection, global shortcuts
+# keyboard==0.13.5
+
+
+# ────────────────────────────────────────────────────────────
+# PHASE 5: Voice
+# ────────────────────────────────────────────────────────────
+
+# Faster-Whisper — fast local speech-to-text
+# Uses CTranslate2 backend, much faster than original Whisper
+# faster-whisper==1.1.0
+
+# SoundDevice — microphone input
+# sounddevice==0.5.1
+
+# SoundFile — audio file reading/writing
+# soundfile==0.12.1
+
+
+# ────────────────────────────────────────────────────────────
+# OPTIONAL: GPU acceleration (uncomment if you have NVIDIA GPU)
+# ────────────────────────────────────────────────────────────
+
+# BitsAndBytes — 8-bit and 4-bit quantization
+# Reduces model memory usage by 50-75% with small quality loss
+# Requires CUDA GPU
+# bitsandbytes==0.45.0

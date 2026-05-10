@@ -1,0 +1,19 @@
+{
+  "request_id": "cbd234b6",
+  "timestamp": "2026-05-08T13:03:50.523822",
+  "user_message": "What can you do?",
+  "system_prompt": "",
+  "conversation_history": [],
+  "rag_chunks": [],
+  "tool_calls": [],
+  "memory_lookups": [],
+  "final_prompt": "",
+  "llm_response": "",
+  "duration_ms": 0,
+  "errors": [
+    {
+      "error": "ContextManager.build() got an unexpected keyword argument 'extra_system_context'",
+      "timestamp": "2026-05-08T13:03:50.524838"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# This folder stores uploaded documents (PDF, TXT, CSV).
+# Files are saved here when the user calls POST /upload.
+# The RAG pipeline reads from here during ingestion.

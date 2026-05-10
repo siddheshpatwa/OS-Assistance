@@ -1,0 +1,29 @@
+{
+  "request_id": "f6c92bf7",
+  "timestamp": "2026-05-08T13:02:52.309139",
+  "user_message": "Open VS Code",
+  "system_prompt": "",
+  "conversation_history": [],
+  "rag_chunks": [],
+  "tool_calls": [
+    {
+      "tool": "open_app",
+      "args": {
+        "app": "vscode",
+        "command": "code"
+      },
+      "result": "{'success': True, 'app': 'vscode', 'command': 'code', 'message': 'Launched: vscode'}",
+      "timestamp": "2026-05-08T13:02:52.329466"
+    }
+  ],
+  "memory_lookups": [],
+  "final_prompt": "",
+  "llm_response": "",
+  "duration_ms": 0,
+  "errors": [
+    {
+      "error": "ContextManager.build() got an unexpected keyword argument 'extra_system_context'",
+      "timestamp": "2026-05-08T13:02:52.331502"
+    }
+  ]
+}

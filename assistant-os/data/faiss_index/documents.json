@@ -1,0 +1,47 @@
+{
+  "7f03bf2bee73": {
+    "doc_id": "7f03bf2bee73",
+    "filename": "resume.pdf",
+    "file_type": "pdf",
+    "char_count": 2290,
+    "chunk_count": 4,
+    "uploaded_at": "2026-05-08T12:25:59.073478",
+    "metadata": {
+      "filename": "resume.pdf",
+      "file_type": "pdf",
+      "char_count": 2290,
+      "file_path": "C:\\Users\\Siddhesh S Patwa\\OneDrive\\Desktop\\ai\\personal assistant\\assistant-os\\backend\\uploads\\resume.pdf",
+      "page_count": 1
+    }
+  },
+  "0735b7e982f8": {
+    "doc_id": "0735b7e982f8",
+    "filename": "AI_for_Web_Applications_Complete.pdf",
+    "file_type": "pdf",
+    "char_count": 1236407,
+    "chunk_count": 2198,
+    "uploaded_at": "2026-05-08T12:28:53.257564",
+    "metadata": {
+      "filename": "AI_for_Web_Applications_Complete.pdf",
+      "file_type": "pdf",
+      "char_count": 1236407,
+      "file_path": "C:\\Users\\Siddhesh S Patwa\\OneDrive\\Desktop\\ai\\personal assistant\\assistant-os\\backend\\uploads\\AI_for_Web_Applications_Complete.pdf",
+      "page_count": 625
+    }
+  },
+  "3c927868bdf3": {
+    "doc_id": "3c927868bdf3",
+    "filename": "Unix_Shell_Programming_Complete.pdf",
+    "file_type": "pdf",
+    "char_count": 976146,
+    "chunk_count": 1808,
+    "uploaded_at": "2026-05-08T12:31:11.607432",
+    "metadata": {
+      "filename": "Unix_Shell_Programming_Complete.pdf",
+      "file_type": "pdf",
+      "char_count": 976146,
+      "file_path": "C:\\Users\\Siddhesh S Patwa\\OneDrive\\Desktop\\ai\\personal assistant\\assistant-os\\backend\\uploads\\Unix_Shell_Programming_Complete.pdf",
+      "page_count": 670
+    }
+  }
+}

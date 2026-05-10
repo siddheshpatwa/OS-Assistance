@@ -1,0 +1,4 @@
+# Persistent data directory.
+# Subfolders created automatically at runtime:
+#   data/faiss_index/   ← FAISS vector index files
+#   data/exports/       ← Exported memories, conversations
